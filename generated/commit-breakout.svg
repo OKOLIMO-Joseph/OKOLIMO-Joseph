@@ -84,7 +84,7 @@
 
     <!-- Top Right Telemetry Stats -->
     <text x="872" y="8" text-anchor="end" class="stats-text">
-      COMMITS: <tspan class="stats-val">362</tspan>  |  DAYS: <tspan class="stats-val">71</tspan>  |  STREAK: <tspan class="stats-val">9</tspan>D  |  PADDLE: <tspan class="stats-val">ACTIVE</tspan>
+      COMMITS: <tspan class="stats-val">361</tspan>  |  DAYS: <tspan class="stats-val">71</tspan>  |  STREAK: <tspan class="stats-val">9</tspan>D  |  PADDLE: <tspan class="stats-val">ACTIVE</tspan>
     </text>
   </g>
 
